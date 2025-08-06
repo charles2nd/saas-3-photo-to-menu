@@ -39,7 +39,7 @@
   },
   "env": {
     "NODE_ENV": "development",
-    "ROOT_PASSWORD": "YOUR_ROOT_PASSWORD_HERE",
+    "ROOT_PASSWORD": "Totoyo55",
     "PROJECT_ROOT": "/path/to/your/project",
     "NEXT_TELEMETRY_DISABLED": "1"
   },
@@ -125,7 +125,7 @@
     ],
     "root_access": {
       "enabled": true,
-      "password": "YOUR_ROOT_PASSWORD_HERE",
+      "password": "Totoyo55",
       "restricted_to": [
         "npm permissions",
         "file ownership",

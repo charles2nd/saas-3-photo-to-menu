@@ -1,6 +1,6 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 .env
+.env.local
 # dependencies
 /node_modules
 /.pnp
@@ -34,6 +34,16 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 !.env.example
+
+# OCR and API keys
+google-cloud-credentials.json
+*.pem
+*.key
+
+# Test files and temporary data
+/temp/
+/test-images/
+/scripts/test-results/
 
 # vercel
 .vercel
